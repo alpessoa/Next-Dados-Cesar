@@ -109,7 +109,7 @@ arquivo.write('leão,terrestre\n')
 arquivo.write('pato,aéreo\n')
 ```
 
-Sempre que um arquivo é lido, é boa prática fechá-lo. Caso o conteúdo dele tenha sido manipulado, as modificações só serão gravadas em permanentemente quando o método `.close()` for alcançado.
+Sempre que um arquivo é lido, é boa prática fechá-lo. Caso o conteúdo dele tenha sido manipulado, as modificações só serão gravadas permanentemente quando o método `.close()` for alcançado.
 
 ```python
 arquivo.close()
